@@ -13,25 +13,21 @@ I am interested in backend development, system architecture, and building struct
 - C
 - C++
 - JavaScript
-- SQL
+
 
 ---
 
 ## 🛠 Backend Development
 
 - Spring Boot
-- Spring Security
 - REST API development
 - MVC architecture
 - Layered architecture
-- Microservices fundamentals
-- Authentication & Authorization (JWT, Role-based access)
-- Exception handling & validation
+- Authentication & Authorization 
 - Logging & monitoring basics
 
 Other backend technologies:
 - Node.js
-- Express.js
 - FastAPI
 - Django
 - .NET Core
@@ -44,21 +40,11 @@ Relational Databases:
 - PostgreSQL
 - MySQL
 - Microsoft SQL Server
-- Oracle
 
 NoSQL Databases:
 - MongoDB
-- Redis
-- Cassandra
 - Firebase
 
-Concepts:
-- Relational schema design
-- Normalization
-- Indexing
-- Query optimization
-- Transactions
-- Database migration tools (Flyway, Liquibase)
 
 ---
 
@@ -89,38 +75,28 @@ Concepts:
 - GitHub
 - GitHub Actions (CI/CD)
 - Docker
-- Docker Compose
 - Maven
 - Gradle
 - Postman
-- Linux basics
-- Shell scripting
-
+  
 ---
 
 ## 🧠 Software & Architecture Concepts
 
 - Object-Oriented Programming (OOP)
-- SOLID principles
 - Clean Code
 - Design Patterns
-- Layered architecture
-- Domain-driven design basics
 - Workflow modeling
-- Audit logging patterns
 - Revision history patterns
-- ERP / CRM-style system modeling
 
 ---
 
 ## 🎯 Areas of Interest
 
-- Backend architecture
+- Backend and frontend architecture
 - Business process modeling
 - Database-driven systems
-- ERP / CRM systems
-- Scalable backend design
-- Production-oriented application structure
+
 
 ---
 
@@ -131,7 +107,7 @@ My repositories include examples of:
 - Layered backend systems
 - Authentication & authorization implementations
 - Workflow-based domain logic
-- Database migration usage
+- Database usage
 - Business-oriented application design
 
 ---
